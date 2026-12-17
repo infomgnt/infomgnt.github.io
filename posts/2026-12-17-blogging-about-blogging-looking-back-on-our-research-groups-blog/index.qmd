@@ -1,0 +1,91 @@
+---
+title: "Blogging About Blogging: Looking Back on Our Research Group’s Blog"
+author:
+- name: Catharina Ochsner
+  url: https://infomgnt.org/members/Catharina_Ochsner/
+  orcid: 0009-0005-3885-3951
+  affiliation: Humboldt-Universität zu Berlin, Berlin School of Library and Information Science 
+  affiliation-url: https://ror.org/01hcx6992
+  ror: https://ror.org/01hcx6992
+- name: Dorothea Strecker
+  url: https://infomgnt.org/members/Dorothea_Strecker/
+  orcid: 0000-0002-9754-3807
+  affiliation: Humboldt-Universität zu Berlin, Berlin School of Library and Information Science
+  ror: https://ror.org/01hcx6992 
+  affiliation-url: https://www.hu-berlin.de/de 
+- name: Jonas Höfting
+  url: https://infomgnt.org/members/Jonas_Höfting/
+  orcid: 0009-0003-4466-1775
+  affiliation: Humboldt-Universität zu Berlin, Berlin School of Library and Information Science
+  ror: https://ror.org/01hcx6992 
+  affiliation-url: https://www.hu-berlin.de/de 
+- name: Heinz Pampel
+  url: https://infomgnt.org/members/Heinz_Pampel/
+  orcid: 0000-0003-3334-2771
+  affiliation: Humboldt-Universität zu Berlin, Berlin School of Library and Information Science 
+  affiliation-url: https://ror.org/01hcx6992
+  ror: https://ror.org/01hcx6992
+date: "2026-12-17"
+categories: [Research, Lab Life]
+citation:
+  url: https://infomgnt.org/posts/2026-11-24-research-quality-in-practice-our-work-with-the-berlin-university-alliance
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+image: lehrstuhl.jpg
+bibliography: references_2026_12_17.bib
+---
+
+<div>
+
+![Figure 1: The Research Group Information Management](lehrstuhl.jpg){fig-align="left"}
+
+</div>
+
+## Introduction
+
+Just in time for the end of 2026, we wanted to take some time to reflect on our research group’s blog and look back on the last 33 months of blogging since our first blog post in March 2024. Therefore, in this post we want to share some statistics and insights and analyze our activities. This is what we found:
+
+## Analysis
+
+Since our first blog post on March 25, 2024, we have published 69 posts in total. Figure 2 depicts our posting frequency since that first post. Over 33 months, we have published about two posts per month. Monthly output ranges from zero to six. We published 17 posts in 2024 (from March), 33 posts in 2025, and 19 posts in 2026 (excluding this one).
+
+![Figure 2: Distribution of Blog Posts 03/2024 - 11/2026](activity.jpeg)
+
+We had the opportunity to collaborate with many colleagues from Germany but also internationally. Figure 3 shows co-authorship relations. While the yellow dots depict current and former members of our research group (n = 12), blue dots represent all of our external collaborators (n = 46). Many external contributors appear in clusters around members, which mirrors collaborations of the research group on certain topics. The network shows that the blog serves as a shared publication venue within and beyond the group.
+
+![Figure 3: Author Network](network.png)
+
+Figure 4 shows the number of entries associated with each institution among the collaborators on our blog posts. Humboldt-Universität zu Berlin is represented in 68 blog posts and the Helmholtz Association in 43 posts. The Göttingen State and University Library appears in 6 posts, while Front Matter, the German Historical Institute Paris, and Verfassungsblog each appear in 2 posts. The remaining institutions form a long tail, with one entry each. Institution types include universities, libraries, and research organizations.
+
+![Figure 4: Institutional Distribution](Distribution_institutions.jpeg)
+
+Besides our international collaborators, we have worked with many colleagues across Germany. Figure 5 shows where our collaborators institutions are located. Like our research group, collaborators are strongly concentrated in the Berlin-Potsdam area. Locations outside of Germany and institutions without ROR ID are not shown.
+
+![Figure 5: Institutional Distribution Across Germany](map.png)
+
+While 42.03% of our blog posts are not affiliated with any specific grant or research project, Figure 6 shows the distribution of posts related to a specific project, with 26.09% of posts on the project [Infra Wiss Blogs](https://infrawissblogs.org/blog.html), 18.84% of posts are on the project [OA Datenpraxis](https://oa-datenpraxis.de/index.html), 18.84% of posts on the project [Pro OAR DE](https://www.ibi.hu-berlin.de/de/forschung/infomanagement/projekte/pro-oar-de), and 4.35% of posts on the project [OASA](https://www.oasa.info/). The total exceeds 100 %, since posts can be linked to several projects. This demonstrates the range of topics covered by the blog, and that it covers both project communication and topics beyond that.
+
+![Figure 6: Project Distribution](Distribution_project_neu.jpeg)
+
+To learn more about our research group’s work and projects, please visit our [official website](http://hu.berlin/infomgnt) or the individual project website (e.g., [Infra Wiss Blogs](https://infrawissblogs.org/blog.html), [OA Datenpraxis](https://oa-datenpraxis.de/index.html), [OASA](https://www.oasa.info/), and [Pro OAR DE](https://www.ibi.hu-berlin.de/de/forschung/infomanagement/projekte/pro-oar-de)).
+
+Out of 69 published posts, 57 posts (82.61%) are written in English, while twelve posts (17.39%) address the German scholarly community. The word count excludes the title of the post, footers, and bibliographies. All blog posts combined used 193 references and have accumulated 36 citations so far. Our most cited blog post (4 citations) is our reflection on the Long Night of Science 2025 [@pampel2025]. You can check it out here: 
+
+Pampel, Heinz, Friedrich Schmidgall, Laura Rothfritz, Max Liebel, and Johanna Schielke. 2025. “Long Night of Science 2025: Communicating Information Management with a Data Puzzle on Open Science.” July 31, 2025.<https://doi.org/10.59350/bd65p-7r071>.
+
+We used a total of 38,484 words, which makes an average of 558 words per post. Figure 7 shows our 20 most used words. Punctuation, numbers, symbols, and URLs were removed, and all tokens were converted to lowercase. German and English stop words were excluded as well as words that have no thematic meaning, like “dass,” “sowie,” “et al.,” “doi,” “can,” and author or project names. The most frequent words are open (364), research (306), data (273), science (204), and information (184). Taken together, the vocabulary suggests a thematic focus on openness, research data, and scholarly communication.
+
+![Figure 7: Top 20 Frequently Used Words in Blog Posts](figure_words.png){width="2399"}
+
+## Conclusion
+
+We thank all our readers for keeping up with our blog and everyone who interacted with our posts on social media or through formal reference mechanisms. We also want to thank all of our collaborators for contributing to our blog and for all the great work we did in 2026. Lastly, we wish everyone happy holidays and a good start in the new year. We will report back here in 2027!
+
+------------------------------------------------------------------------
+
+Further information about the research group can be found on our [official website](http://hu.berlin/infomgnt).
+
+This text – excluding quotes and otherwise labeled parts – is licensed under the [CC BY 4.0 DEED](https://creativecommons.org/licenses/by/4.0/deed.de). 
+
+------------------------------------------------------------------------

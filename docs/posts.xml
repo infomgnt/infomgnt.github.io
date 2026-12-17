@@ -10,7 +10,116 @@
 <atom:link href="https://infomgnt.org/posts.xml" rel="self" type="application/rss+xml"/>
 <description>Research Group Information Management @ Humboldt-Universität zu Berlin</description>
 <generator>quarto-1.5.56</generator>
-<lastBuildDate>Mon, 23 Nov 2026 23:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Blogging About Blogging: Looking Back on Our Research Group’s Blog</title>
+  <dc:creator>Catharina Ochsner</dc:creator>
+  <dc:creator>Dorothea Strecker</dc:creator>
+  <dc:creator>Jonas Höfting</dc:creator>
+  <dc:creator>Heinz Pampel</dc:creator>
+  <link>https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div>
+<div class="quarto-figure quarto-figure-left">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/lehrstuhl.jpg" class="img-fluid figure-img"></p>
+<figcaption>Figure 1: The Research Group Information Management</figcaption>
+</figure>
+</div>
+</div>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Just in time for the end of 2026, we wanted to take some time to reflect on our research group’s blog and look back on the last 33 months of blogging since our first blog post in March 2024. Therefore, in this post we want to share some statistics and insights and analyze our activities. This is what we found:</p>
+</section>
+<section id="analysis" class="level2">
+<h2 class="anchored" data-anchor-id="analysis">Analysis</h2>
+<p>Since our first blog post on March 25, 2024, we have published 69 posts in total. Figure 2 depicts our posting frequency since that first post. Over 33 months, we have published about two posts per month. Monthly output ranges from zero to six. We published 17 posts in 2024 (from March), 33 posts in 2025, and 19 posts in 2026 (excluding this one).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/activity.jpeg" class="img-fluid figure-img"></p>
+<figcaption>Figure 2: Distribution of Blog Posts 03/2024 - 11/2026</figcaption>
+</figure>
+</div>
+<p>We had the opportunity to collaborate with many colleagues from Germany but also internationally. Figure 3 shows co-authorship relations. While the yellow dots depict current and former members of our research group (n = 12), blue dots represent all of our external collaborators (n = 46). Many external contributors appear in clusters around members, which mirrors collaborations of the research group on certain topics. The network shows that the blog serves as a shared publication venue within and beyond the group.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/network.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 3: Author Network</figcaption>
+</figure>
+</div>
+<p>Figure 4 shows the number of entries associated with each institution among the collaborators on our blog posts. Humboldt-Universität zu Berlin is represented in 68 blog posts and the Helmholtz Association in 43 posts. The Göttingen State and University Library appears in 6 posts, while Front Matter, the German Historical Institute Paris, and Verfassungsblog each appear in 2 posts. The remaining institutions form a long tail, with one entry each. Institution types include universities, libraries, and research organizations.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/Distribution_institutions.jpeg" class="img-fluid figure-img"></p>
+<figcaption>Figure 4: Institutional Distribution</figcaption>
+</figure>
+</div>
+<p>Besides our international collaborators, we have worked with many colleagues across Germany. Figure 5 shows where our collaborators institutions are located. Like our research group, collaborators are strongly concentrated in the Berlin-Potsdam area. Locations outside of Germany and institutions without ROR ID are not shown.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/map.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5: Institutional Distribution Across Germany</figcaption>
+</figure>
+</div>
+<p>While 42.03% of our blog posts are not affiliated with any specific grant or research project, Figure 6 shows the distribution of posts related to a specific project, with 26.09% of posts on the project <a href="https://infrawissblogs.org/blog.html">Infra Wiss Blogs</a>, 18.84% of posts are on the project <a href="https://oa-datenpraxis.de/index.html">OA Datenpraxis</a>, 18.84% of posts on the project <a href="https://www.ibi.hu-berlin.de/de/forschung/infomanagement/projekte/pro-oar-de">Pro OAR DE</a>, and 4.35% of posts on the project <a href="https://www.oasa.info/">OASA</a>. The total exceeds 100 %, since posts can be linked to several projects. This demonstrates the range of topics covered by the blog, and that it covers both project communication and topics beyond that.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/Distribution_project_neu.jpeg" class="img-fluid figure-img"></p>
+<figcaption>Figure 6: Project Distribution</figcaption>
+</figure>
+</div>
+<p>To learn more about our research group’s work and projects, please visit our <a href="http://hu.berlin/infomgnt">official website</a> or the individual project website (e.g., <a href="https://infrawissblogs.org/blog.html">Infra Wiss Blogs</a>, <a href="https://oa-datenpraxis.de/index.html">OA Datenpraxis</a>, <a href="https://www.oasa.info/">OASA</a>, and <a href="https://www.ibi.hu-berlin.de/de/forschung/infomanagement/projekte/pro-oar-de">Pro OAR DE</a>).</p>
+<p>Out of 69 published posts, 57 posts (82.61%) are written in English, while twelve posts (17.39%) address the German scholarly community. The word count excludes the title of the post, footers, and bibliographies. All blog posts combined used 193 references and have accumulated 36 citations so far. Our most cited blog post (4 citations) is our reflection on the Long Night of Science 2025 <span class="citation" data-cites="pampel2025">(Pampel et al. 2025)</span>. You can check it out here:&nbsp;</p>
+<p>Pampel, Heinz, Friedrich Schmidgall, Laura Rothfritz, Max Liebel, and Johanna Schielke. 2025. “Long Night of Science 2025: Communicating Information Management with a Data Puzzle on Open Science.” July 31, 2025.<a href="https://doi.org/10.59350/bd65p-7r071" class="uri">https://doi.org/10.59350/bd65p-7r071</a>.</p>
+<p>We used a total of 38,484 words, which makes an average of 558 words per post. Figure 7 shows our 20 most used words. Punctuation, numbers, symbols, and URLs were removed, and all tokens were converted to lowercase. German and English stop words were excluded as well as words that have no thematic meaning, like “dass,” “sowie,” “et al.,” “doi,” “can,” and author or project names. The most frequent words are open (364), research (306), data (273), science (204), and information (184). Taken together, the vocabulary suggests a thematic focus on openness, research data, and scholarly communication.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/figure_words.png" class="img-fluid figure-img" width="2399"></p>
+<figcaption>Figure 7: Top 20 Frequently Used Words in Blog Posts</figcaption>
+</figure>
+</div>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>We thank all our readers for keeping up with our blog and everyone who interacted with our posts on social media or through formal reference mechanisms. We also want to thank all of our collaborators for contributing to our blog and for all the great work we did in 2026. Lastly, we wish everyone happy holidays and a good start in the new year. We will report back here in 2027!</p>
+<hr>
+<p>Further information about the research group can be found on our <a href="http://hu.berlin/infomgnt">official website</a>.</p>
+<p>This text – excluding quotes and otherwise labeled parts – is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0 DEED</a>.&nbsp;</p>
+<hr>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
+<div id="ref-pampel2025" class="csl-entry">
+Pampel, Heinz, Friedrich Schmidgall, Laura Rothfritz, Max Liebel, and Johanna Schielke. 2025. <span>“Long <span>Night</span> of <span>Science</span> 2025: <span>Communicating</span> <span>Information</span> <span>Management</span> with a <span>Data</span> <span>Puzzle</span> on <span>Open</span> <span>Science</span>.”</span> <em>Front Matter</em>. <a href="https://doi.org/10.59350/bd65p-7r071">https://doi.org/10.59350/bd65p-7r071</a>.
+</div>
+</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{ochsner2026,
+  author = {Ochsner, Catharina and Strecker, Dorothea and Höfting, Jonas
+    and Pampel, Heinz},
+  title = {Blogging {About} {Blogging:} {Looking} {Back} on {Our}
+    {Research} {Group’s} {Blog}},
+  date = {2026-12-17},
+  url = {https://infomgnt.org/posts/2026-11-24-research-quality-in-practice-our-work-with-the-berlin-university-alliance},
+  langid = {en}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-ochsner2026" class="csl-entry quarto-appendix-citeas">
+Ochsner, Catharina, Dorothea Strecker, Jonas Höfting, and Heinz Pampel.
+2026. <span>“Blogging About Blogging: Looking Back on Our Research
+Group’s Blog.”</span> December 17, 2026. <a href="https://infomgnt.org/posts/2026-11-24-research-quality-in-practice-our-work-with-the-berlin-university-alliance">https://infomgnt.org/posts/2026-11-24-research-quality-in-practice-our-work-with-the-berlin-university-alliance</a>.
+</div></div></section></div> ]]></description>
+  <category>Research</category>
+  <category>Lab Life</category>
+  <guid>https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/</guid>
+  <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://infomgnt.org/posts/2026-12-17-blogging-about-blogging-looking-back-on-our-research-groups-blog/lehrstuhl.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>Research Quality in Practice: Our Work with the Berlin University Alliance (BUA)</title>
   <dc:creator>Jonas Höfting</dc:creator>
@@ -1457,78 +1566,6 @@ Scholarly Blogs.”</span> January 9, 2026. <a href="https://doi.org/10.59350/zz
   <guid>https://infomgnt.org/posts/2026-01-09-virtual-discussion-requirements-for-a-cooperative-information-infrastracture/</guid>
   <pubDate>Thu, 08 Jan 2026 23:00:00 GMT</pubDate>
   <media:content url="https://infomgnt.org/posts/2026-01-09-virtual-discussion-requirements-for-a-cooperative-information-infrastracture/Anforderungskatalog.png" medium="image" type="image/png" height="87" width="144"/>
-</item>
-<item>
-  <title>Integrating Open Access Repositories into the Broader Open Science Landscape: OpenAlex and COAR</title>
-  <dc:creator>Lisa Matthias</dc:creator>
-  <dc:creator>Christopher Onzie Khamis</dc:creator>
-  <dc:creator>Heinz Pampel</dc:creator>
-  <link>https://infomgnt.org/posts/2025-12-10-integrating-open-access-repositories-into-the-broader-open-science-landscape/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>The Pro OAR DE project, running from September 2023 to August 2026, has dedicated the past two years to collaborating with German Open Access (OA) repository managers and and the global Open Science community to professionalize repository infrastructure.</p>
-<p>On October 30th, 2025, following a series of six networking forums, we hosted a pivotal session marking the culmination of these efforts. The event brought together a technical roadmap for repository integration, concrete use‑cases, and a forward‑looking discussion on AI‑driven discovery and interoperability.</p>
-<p><img src="https://infomgnt.org/posts/2025-12-10-integrating-open-access-repositories-into-the-broader-open-science-landscape/Blogpost_WS7.jpg" class="img-fluid"></p>
-<p>As the <a href="https://zenodo.org/record/12562">Confederation of Open Access Repositories (COAR) manifesto</a> states regarding the true value of Open Access:</p>
-<p><em>“Each individual repository is of limited value for research: the real power of Open Access lies in the possibility of connecting and tying together repositories, which is why we need interoperability.” <span class="citation" data-cites="rodrigues_case_2011">(Rodrigues, Clobridge, and COAR Working Group 2: Repository Interoperability 2011)</span></em></p>
-<p>This webinar embodied that insight, welcoming presenters Kyle Demes (OpenAlex) and Kathleen Shearer (COAR), with participation from 87 repository managers and OA professionals.</p>
-<p>The slides from the session are available <a href="https://zenodo.org/doi/10.5281/zenodo.17582061">online</a>.</p>
-<section id="openalex-elevating-repositories-as-primary-sources" class="level3">
-<h3 class="anchored" data-anchor-id="openalex-elevating-repositories-as-primary-sources">1. OpenAlex: Elevating Repositories as Primary Sources</h3>
-<p><a href="https://openalex.org/">OpenAlex</a> where <a href="https://orcid.org/0000-0003-2780-0393">Kyle Demes</a> serves as Chief Operating Officer, is a comprehensive index of scholarly works and research information. It aims to aggregate the full spectrum of research outputs, i.e., publications, authors, institutions, funders, and topics, into a single, fully open resource.</p>
-<p>Kyle shared the exciting news that OpenAlex now recognizes institutional repositories as primary data sources, representing a shift from treating them merely as secondary links to alternative versions of existing works. This allows OpenAlex to mint new records for repository content, even when those works are absent from other aggregators. Demes also highlighted OpenAlex’s commitment to Open Code, Open Data, Open API, and Open User Interface practices.</p>
-<p><br>
-This strategic pivot has fostered direct collaborations with major repositories, such as HAL (short for Hyper Articles en Ligne ‘Hyper Articles Online’) and Research Portal Denmark. OpenAlex is currently developing public “pipes” to ingest OAI‑PMH streams, thereby enhancing data curation and quality in accordance with <a href="https://guidelines.openaire.eu/en/latest/">OpenAIRE guidelines</a> for repository managers.</p>
-<p>Demes emphasizes the importance of distinguishing scholarly from non‑scholarly content and providing precise publication‑type descriptors. He argued that robust internal quality‑assurance processes are vital to improving the usability of metadata for downstream applications. However, the platform faces ongoing challenges. According to Demes, a particularly concerning trend is that works previously labeled as Open Access are being closed again, necessitating the review of numerous records included in OpenAlex.</p>
-</section>
-<section id="coar-advancing-open-access-repositories" class="level3">
-<h3 class="anchored" data-anchor-id="coar-advancing-open-access-repositories">2. COAR: Advancing Open Access Repositories</h3>
-<p>The Confederation of Open Access Repositories <a href="https://coar-repositories.org/">COAR</a> with <a href="https://orcid.org/0000-0001-8617-5781">Kathleen Shearer</a> as Executive Director, brings together 162 members and partners across 50 countries, uniting libraries, research institutions, and funding organizations in a global network.</p>
-<p>Shearer spoke of COAR’s vision for an ecosystem of interoperable digital research objects that are dynamically versioned, searchable, amenable to text mining, and capable of near‑immediate dissemination. This ecosystem should support diverse post‑publication review models, recognize various contributorship roles, and integrate data, code, interpretations, preregistrations, data‑management platforms, and quality‑control mechanisms.</p>
-<p><a href="https://coar-notify.net/">COAR’s Notify Initiative</a> exemplifies this vision by developing a decentralized framework that connects research outputs with external services, such as overlay journals and open‑peer‑review platforms, through linked‑data notifications This has already been adopted by systems including DSpace, Harvard Dataverse, and EPrints.</p>
-<p>Recent COAR projects highlight its commitment to enhancing repository functionality while maintaining openness. The organization’s July 2025 “Dealing with Bots” task force and its work on semantic multilingual searching address key technical challenges facing the repository community. COAR also promotes controlled vocabularies and Persistent Identifier (PID) interoperability through its PIDs Task Force, and a <a href="https://doi.org/10.5281/zenodo.7108101">Community Framework for Good Practices</a> which directly benefit platforms like OpenAlex that rely on high‑quality repository metadata. The newly launched <a href="https://ird.coar-repositories.org/">International Repository Directory</a> (IRD) further enhances accessibility to the global repository network, addressing limitations of older directory services.</p>
-</section>
-<section id="converging-priorities-the-value-of-curation-and-interoperability" class="level3">
-<h3 class="anchored" data-anchor-id="converging-priorities-the-value-of-curation-and-interoperability">3. Converging Priorities: The Value of Curation and Interoperability</h3>
-<p>OpenAlex and COAR share a fundamental commitment to rigorous curation and interoperability as cornerstones of effective open scholarly infrastructure. While OpenAlex focuses on ingesting and enriching repository metadata to build a comprehensive scholarly knowledge graph, COAR provides the normative and technical foundation that enhances this work. Through standardized vocabularies, PID coordination, best practice frameworks, its repository directory, and notification protocols, COAR creates the infrastructure that enables reliable and scalable metadata exchange. This synergistic relationship demonstrates how a well‑curated repository ecosystem can feed robust discovery platforms, ultimately advancing the broader mission of Open Science.</p>
-<p>We extend our sincere thanks to Kyle, Kathleen, and all the participants. We welcome your feedback on all the activities of the project Pro OAR DE and look forward to continuing this important dialogue as we collectively strengthen the Open Access repository landscape.</p>
-<p>For more information about Pro OAR DE and our upcoming activities, please visit our <a href="https://www.ibi.hu-berlin.de/de/forschung/infomanagement/projekte/pro-oar-de">website</a>.</p>
-<p>This text – excluding quotes and otherwise labeled sections – is licensed under the CC BY 4.0 DEED.</p>
-
-
-
-</section>
-
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
-<div id="ref-matthias_pro_2025" class="csl-entry">
-Matthias, Lisa, Kyle Demes, and Kathleen Shearer. 2025. <span>“Pro <span>OAR</span> <span>DE</span> <span>Virtual</span> <span>Networking</span> <span>Forum</span>: <span>Integration</span> of <span>Institutional</span> <span>Open</span> <span>Access</span> <span>Repositories</span> into the <span>Broader</span> <span>Open</span> <span>Science</span> <span>Landscape</span>,”</span> November. <a href="https://doi.org/10.5281/ZENODO.17582061">https://doi.org/10.5281/ZENODO.17582061</a>.
-</div>
-<div id="ref-rodrigues_case_2011" class="csl-entry">
-Rodrigues, Eloy, Abby Clobridge, and COAR Working Group 2: Repository Interoperability. 2011. <span>“The <span>Case</span> <span>For</span> <span>Interoperability</span> <span>For</span> <span>Open</span> <span>Access</span> <span>Repositories</span>.”</span> Zenodo. <a href="https://doi.org/10.5281/ZENODO.12562">https://doi.org/10.5281/ZENODO.12562</a>.
-</div>
-</div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{matthias2025,
-  author = {Matthias, Lisa and Onzie Khamis, Christopher and Pampel,
-    Heinz},
-  title = {Integrating {Open} {Access} {Repositories} into the {Broader}
-    {Open} {Science} {Landscape:} {OpenAlex} and {COAR}},
-  date = {2025-12-10},
-  url = {https://doi.org/10.59350/3hp72-ec349},
-  langid = {en}
-}
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-matthias2025" class="csl-entry quarto-appendix-citeas">
-Matthias, Lisa, Christopher Onzie Khamis, and Heinz Pampel. 2025.
-<span>“Integrating Open Access Repositories into the Broader Open
-Science Landscape: OpenAlex and COAR.”</span> December 10, 2025. <a href="https://doi.org/10.59350/3hp72-ec349">https://doi.org/10.59350/3hp72-ec349</a>.
-</div></div></section></div> ]]></description>
-  <category>Lab Life</category>
-  <category>Research</category>
-  <guid>https://infomgnt.org/posts/2025-12-10-integrating-open-access-repositories-into-the-broader-open-science-landscape/</guid>
-  <pubDate>Tue, 09 Dec 2025 23:00:00 GMT</pubDate>
-  <media:content url="https://infomgnt.org/posts/2025-12-10-integrating-open-access-repositories-into-the-broader-open-science-landscape/Blogpost_WS7.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
