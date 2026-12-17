@@ -22,13 +22,13 @@ author:
 - name: Heinz Pampel
   url: https://infomgnt.org/members/Heinz_Pampel/
   orcid: 0000-0003-3334-2771
-  affiliation: Humboldt-Universität zu Berlin, Berlin School of Library and Information Science 
+  affiliation: Humboldt-Universität zu Berlin, Berlin School of Library and Information Science
   affiliation-url: https://ror.org/01hcx6992
   ror: https://ror.org/01hcx6992
 date: "2026-12-17"
 categories: [Research, Lab Life]
 citation:
-  url: https://infomgnt.org/posts/2026-11-24-research-quality-in-practice-our-work-with-the-berlin-university-alliance
+  url: https://doi.org/10.59350/bp63t-eb807
 license:
   name: CC BY 4.0
   url: https://creativecommons.org/licenses/by/4.0/
