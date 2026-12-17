@@ -72,7 +72,7 @@ To learn more about our research group’s work and projects, please visit our [
 
 Out of 69 published posts, 57 posts (82.61%) are written in English, while twelve posts (17.39%) address the German scholarly community. The word count excludes the title of the post, footers, and bibliographies. All blog posts combined used 193 references and have accumulated 36 citations so far. Our most cited blog post (4 citations) is our reflection on the Long Night of Science 2025 [@pampel2025]. You can check it out here: 
 
-Pampel, Heinz, Friedrich Schmidgall, Laura Rothfritz, Max Liebel, and Johanna Schielke. 2025. “Long Night of Science 2025: Communicating Information Management with a Data Puzzle on Open Science.” July 31, 2025.<https://doi.org/10.59350/bd65p-7r071>.
+Pampel, Heinz, Friedrich Schmidgall, Laura Rothfritz, Max Liebel, and Johanna Schielke. 2025. “Long Night of Science 2025: Communicating Information Management with a Data Puzzle on Open Science.” July 31, 2025. <https://doi.org/10.59350/bd65p-7r071>.
 
 We used a total of 38,484 words, which makes an average of 558 words per post. Figure 7 shows our 20 most used words. Punctuation, numbers, symbols, and URLs were removed, and all tokens were converted to lowercase. German and English stop words were excluded as well as words that have no thematic meaning, like “dass,” “sowie,” “et al.,” “doi,” “can,” and author or project names. The most frequent words are open (364), research (306), data (273), science (204), and information (184). Taken together, the vocabulary suggests a thematic focus on openness, research data, and scholarly communication.
 
